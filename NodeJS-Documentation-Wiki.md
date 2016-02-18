@@ -14,6 +14,15 @@ Summary: Chris & the members are working on a `roadmap.md` to clarify
 exactly what's going on. It streamlines the process of what's going on
 with the `Docs` team. This should be landing soon. 
 
+So `ROADMAP.md` landed and it's awesome. It really was a necessity.
+you can check it out here(Roadmap.md)[https://github.com/nodejs/docs/blob/master/ROADMAP.md]
+
+We have the promises coming to core soon `@chrisdickinson` and the `Docs team` is on it. 
+so there's that. Here check out the new repo for nodejs promises (Here)[https://github.com/nodejs/promises]
+
+We Still working on `nodejs streams` Documentation, trying to get them into shape.
+Everybody is busy all over the board, but with time & persistence, we'll get it done. 
+
 **Contributing** 
 If you're looking to help with the `nodejs/docs` repo, come on down
 we would love to have you. Chat with @chrisdickinson and he should 
